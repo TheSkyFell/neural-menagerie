@@ -1,0 +1,3349 @@
+{
+ "_about": "Facts from a test server running the Create: Mint & Machine modpack (2026-12-13): each mob's health, size, boss tag, spawn dimensions, and average drops per player kill over 400 loot-table rolls. Item facts: class, stack size, rarity.",
+ "items": {
+  "alpinewhispers:homespun_wool": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "alpinewhispers:reindeer": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "ars_nouveau:wilden_tribute": {
+   "block": false,
+   "class": "ModItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "bosses_of_mass_destruction:ancient_anima": {
+   "block": false,
+   "class": "MaterialItem",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 64
+  },
+  "bosses_of_mass_destruction:blazing_eye": {
+   "block": false,
+   "class": "MaterialItem",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 64
+  },
+  "bosses_of_mass_destruction:crystal_fruit": {
+   "block": false,
+   "class": "CrystalFruitItem",
+   "food": true,
+   "rarity": "RARE",
+   "stack": 64
+  },
+  "bosses_of_mass_destruction:obsidian_heart": {
+   "block": false,
+   "class": "MaterialItem",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 64
+  },
+  "bosses_of_mass_destruction:void_thorn": {
+   "block": false,
+   "class": "MaterialItem",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 64
+  },
+  "botania:black_lotus": {
+   "block": false,
+   "class": "BlackLotusItem",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 64
+  },
+  "botania:life_essence": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "brewery:brewfest_hat": {
+   "block": false,
+   "class": "TexturedArmorItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 1
+  },
+  "brewery:fried_chicken": {
+   "block": true,
+   "class": "PlaceableEffectFoodItem",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "brewery:half_chicken": {
+   "block": true,
+   "class": "PlaceableEffectFoodItem",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "brewery:patterned_wool": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "cataclysm:abyssal_egg": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 64
+  },
+  "cataclysm:amethyst_crab_meat": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "cataclysm:amethyst_crab_shell": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "cataclysm:ancient_metal_block": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "cataclysm:ancient_metal_ingot": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "cataclysm:ancient_metal_nugget": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "cataclysm:black_steel_ingot": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "cataclysm:black_steel_nugget": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "cataclysm:burning_ashes": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 64
+  },
+  "cataclysm:chitin_claw": {
+   "block": false,
+   "class": "Chitin_Claw",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:coral_chunk": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "cataclysm:crystallized_coral_fragments": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "cataclysm:cursium_ingot": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "CATACLYSM_MALEDICTUS",
+   "stack": 64
+  },
+  "cataclysm:dying_ember": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "cataclysm:essence_of_the_storm": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 64
+  },
+  "cataclysm:ignitium_ingot": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "CATACLYSM_IGNITIUM",
+   "stack": 64
+  },
+  "cataclysm:infernal_forge": {
+   "block": false,
+   "class": "Infernal_forge",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:kobolediator_skull": {
+   "block": true,
+   "class": "CataclysmSkullItem",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "cataclysm:koboleton_bone": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "cataclysm:lacrima": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "cataclysm:lava_power_cell": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 64
+  },
+  "cataclysm:lionfish": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "cataclysm:monstrous_horn": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 64
+  },
+  "cataclysm:music_disc_ancient_remnant": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:music_disc_ignis": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:music_disc_maledictus": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:music_disc_netherite_monstrosity": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:music_disc_scylla": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:music_disc_the_harbinger": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:music_disc_the_leviathan": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:remnant_skull": {
+   "block": false,
+   "class": "Remnant_Skull",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:sandstorm_in_a_bottle": {
+   "block": false,
+   "class": "Sandstorm_In_A_Bottle",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:strange_key": {
+   "block": false,
+   "class": "Strange_Key",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 64
+  },
+  "cataclysm:tidal_claws": {
+   "block": false,
+   "class": "Tidal_Claws",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 1
+  },
+  "cataclysm:witherite_block": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "EPIC",
+   "stack": 64
+  },
+  "crabbersdelight:crab": {
+   "block": false,
+   "class": "ConsumableItem",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "crabbersdelight:crab_claw": {
+   "block": false,
+   "class": "CrabClawItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 1
+  },
+  "crabbersdelight:crab_legs": {
+   "block": false,
+   "class": "ConsumableItem",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "create:brass_sheet": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "create:iron_sheet": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "ecologics:crab_meat": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "enchanted:mandrake_root": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "enchanted:mandrake_seeds": {
+   "block": true,
+   "class": "ItemNameBlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "farmersdelight:onion": {
+   "block": true,
+   "class": "ItemNameBlockItem",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "forbidden_arcanus:corrupt_soul": {
+   "block": false,
+   "class": "DarkSoulItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "forbidden_arcanus:enchanted_soul": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "forbidden_arcanus:soul": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "friendsandfoes:barnacle_tooth": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "friendsandfoes:crab_claw": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "friendsandfoes:penguin_feather": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "friendsandfoes:totem_of_freezing": {
+   "block": false,
+   "class": "TotemItem",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 1
+  },
+  "friendsandfoes:totem_of_illusion": {
+   "block": false,
+   "class": "TotemItem",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 1
+  },
+  "friendsandfoes:wildfire_crown_fragment": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "hearthandharvest:crow_feather": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "meadow:raw_buffalo_meat": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:arrow": {
+   "block": false,
+   "class": "ArrowItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:bamboo": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:beef": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:blue_ice": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:bone": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:bone_meal": {
+   "block": false,
+   "class": "BoneMealItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:carrot": {
+   "block": true,
+   "class": "ItemNameBlockItem",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:coal": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:cod": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:copper_ingot": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:diamond": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:dirt": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:emerald": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:ender_pearl": {
+   "block": false,
+   "class": "EnderpearlItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 16
+  },
+  "minecraft:feather": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:glow_berries": {
+   "block": true,
+   "class": "ItemNameBlockItem",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:glowstone_dust": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:gold_nugget": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:gunpowder": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:hay_block": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:ink_sac": {
+   "block": false,
+   "class": "InkSacItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:iron_ingot": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:leather": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:melon_slice": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:mutton": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:nautilus_shell": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:porkchop": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:potato": {
+   "block": true,
+   "class": "ItemNameBlockItem",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:pufferfish": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:redstone": {
+   "block": true,
+   "class": "ItemNameBlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:rotten_flesh": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:salmon": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:seagrass": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:slime_ball": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:snowball": {
+   "block": false,
+   "class": "SnowballItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 16
+  },
+  "minecraft:stick": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:string": {
+   "block": true,
+   "class": "ItemNameBlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:tropical_fish": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:tuff": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:turtle_scute": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:anglerfish": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:bass": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:blobfish": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:bushmeat": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:catfish": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:clam_meat": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:drumstick": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:duck": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:fat": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:fur": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:glow_goop": {
+   "block": true,
+   "class": "GlowGoopItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:hide": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:lizard_tail": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:mammoth_meat": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:morsel": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:piranha": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:scorpion_poison_gland": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:snail_shell": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "naturalist:tooth": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "quark:crab_shell": {
+   "block": false,
+   "class": "ZetaItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "quark:diamond_heart": {
+   "block": false,
+   "class": "DiamondHeartItem",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "quark:forgotten_hat": {
+   "block": false,
+   "class": "ForgottenHatItem",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 1
+  },
+  "quark:soul_bead": {
+   "block": false,
+   "class": "SoulBeadItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "thaumaturge:brain": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "thaumaturge:crystal_aer": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "thaumaturge:crystal_terra": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "thaumaturge:curio_knowledge": {
+   "block": false,
+   "class": "ItemCurio",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "thaumaturge:curio_rites": {
+   "block": false,
+   "class": "ItemCurio",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "thaumaturge:eldritch_eye": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "thaumaturge:loot_bag_rare": {
+   "block": false,
+   "class": "LootBagItem",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 16
+  },
+  "thaumaturge:mechanism_simple": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "thaumaturge:mind_biothaumic": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "thaumaturge:mind_clockwork": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "thaumaturge:morphic_resonator": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "thaumaturge:occult_armor_trim_smithing_template": {
+   "block": false,
+   "class": "SmithingTemplateItem",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 64
+  },
+  "thaumaturge:plank_greatwood": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "thaumaturge:primordial_pearl": {
+   "block": false,
+   "class": "PrimordialPearlItem",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 1
+  },
+  "twilightdelight:phantom_bone": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "wildernature:bison_horn": {
+   "block": false,
+   "class": "BisonHornItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 1
+  },
+  "wildernature:bison_meat": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "wildernature:cassowary_meat": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "wildernature:hazelnut": {
+   "block": true,
+   "class": "ItemNameBlockItem",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "wildernature:loot_bag": {
+   "block": false,
+   "class": "LootBagItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "wildernature:thick_leather": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "wildernature:turkey_meat": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "wildernature:venison": {
+   "block": false,
+   "class": "Item",
+   "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  }
+ },
+ "mobs": {
+  "alpinewhispers:alpine_sheep": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "alpinewhispers:homespun_wool": 1.0425,
+    "minecraft:mutton": 1.985
+   },
+   "height": 1.1,
+   "hp": 14.0,
+   "name": "Alpine Sheep",
+   "width": 0.8
+  },
+  "alpinewhispers:reindeer": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "alpinewhispers:reindeer": 1.9775,
+    "minecraft:leather": 1.0125
+   },
+   "height": 1.6,
+   "hp": 40.0,
+   "name": "Reindeer",
+   "width": 1.1
+  },
+  "ars_nouveau:wilden_boss": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {},
+   "height": 2.25,
+   "hp": 1000.0,
+   "name": "Wilden Chimera",
+   "width": 2.5
+  },
+  "bosses_of_mass_destruction:gauntlet": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {},
+   "height": 4.0,
+   "hp": 250.0,
+   "name": "Nether Gauntlet",
+   "width": 5.0
+  },
+  "bosses_of_mass_destruction:lich": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "bosses_of_mass_destruction:ancient_anima": 2.0,
+    "minecraft:bone": 4.5725,
+    "minecraft:diamond": 6.0075
+   },
+   "height": 3.0,
+   "hp": 300.0,
+   "name": "Night Lich",
+   "width": 1.8
+  },
+  "bosses_of_mass_destruction:obsidilith": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {},
+   "height": 4.4,
+   "hp": 300.0,
+   "name": "Obsidilith",
+   "width": 2.0
+  },
+  "bosses_of_mass_destruction:void_blossom": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "bosses_of_mass_destruction:crystal_fruit": 2.5225,
+    "bosses_of_mass_destruction:void_thorn": 2.0
+   },
+   "height": 10.0,
+   "hp": 350.0,
+   "name": "Void Blossom",
+   "width": 8.0
+  },
+  "botania:doppleganger": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {},
+   "height": 1.8,
+   "hp": 320.0,
+   "name": "Guardian of Gaia",
+   "width": 0.6
+  },
+  "botania:manaseal_creeper": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:deep_ocean",
+    "mintmachine:mines",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "botania:black_lotus": 0.05,
+    "minecraft:gunpowder": 1.0
+   },
+   "height": 1.7,
+   "hp": 20.0,
+   "name": "Manaseal Creeper",
+   "width": 0.6
+  },
+  "brewery:beer_elemental": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "brewery:brewfest_hat": 0.005,
+    "brewery:fried_chicken": 1.015,
+    "brewery:half_chicken": 1.485,
+    "brewery:patterned_wool": 1.0
+   },
+   "height": 1.6,
+   "hp": 80.0,
+   "name": "Booze",
+   "width": 1.0
+  },
+  "cataclysm:amethyst_crab": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "mintmachine:mines"
+   ],
+   "drops": {
+    "cataclysm:amethyst_crab_meat": 7.05,
+    "cataclysm:amethyst_crab_shell": 3.98
+   },
+   "height": 2.6,
+   "hp": 200.0,
+   "name": "Amethyst Crab",
+   "width": 2.5
+  },
+  "cataclysm:ancient_remnant": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:ancient_metal_block": 1.0,
+    "cataclysm:music_disc_ancient_remnant": 0.0875,
+    "cataclysm:remnant_skull": 1.0,
+    "cataclysm:sandstorm_in_a_bottle": 1.0
+   },
+   "height": 5.0,
+   "hp": 450.0,
+   "name": "Ancient Remnant",
+   "width": 4.35
+  },
+  "cataclysm:aptrgangr": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:black_steel_ingot": 1.455,
+    "cataclysm:black_steel_nugget": 3.0675,
+    "cataclysm:strange_key": 1.0,
+    "minecraft:bone": 2.4875,
+    "minecraft:rotten_flesh": 2.5
+   },
+   "height": 4.0,
+   "hp": 160.0,
+   "name": "Aptrgangr",
+   "width": 2.4
+  },
+  "cataclysm:cindaria": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:lacrima": 2.5075
+   },
+   "height": 2.3,
+   "hp": 60.0,
+   "name": "Cindaria",
+   "width": 0.6
+  },
+  "cataclysm:clawdian": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:chitin_claw": 1.0,
+    "cataclysm:lacrima": 6.5175
+   },
+   "height": 4.5,
+   "hp": 225.0,
+   "name": "Clawdian",
+   "width": 2.5
+  },
+  "cataclysm:coral_golem": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "cataclysm:crystallized_coral_fragments": 1.0
+   },
+   "height": 2.7,
+   "hp": 110.0,
+   "name": "Coral Golem",
+   "width": 2.5
+  },
+  "cataclysm:coralssus": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:coral_chunk": 1.0
+   },
+   "height": 2.85,
+   "hp": 160.0,
+   "name": "Coralssus",
+   "width": 2.75
+  },
+  "cataclysm:deepling": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "minecraft:nautilus_shell": 1.0
+   },
+   "height": 2.3,
+   "hp": 26.0,
+   "name": "Deepling",
+   "width": 0.6
+  },
+  "cataclysm:deepling_angler": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "minecraft:nautilus_shell": 0.03
+   },
+   "height": 2.45,
+   "hp": 30.0,
+   "name": "Deepling Angler",
+   "width": 0.65
+  },
+  "cataclysm:deepling_brute": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "minecraft:nautilus_shell": 0.0375
+   },
+   "height": 2.6,
+   "hp": 60.0,
+   "name": "Deepling Brute",
+   "width": 0.7
+  },
+  "cataclysm:draugr": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:black_steel_ingot": 0.0375,
+    "cataclysm:black_steel_nugget": 0.5275,
+    "minecraft:bone": 1.1175,
+    "minecraft:rotten_flesh": 0.9775
+   },
+   "height": 1.95,
+   "hp": 28.0,
+   "name": "Draugr",
+   "width": 0.6
+  },
+  "cataclysm:drowned_host": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:lacrima": 0.105,
+    "minecraft:rotten_flesh": 1.0175
+   },
+   "height": 1.95,
+   "hp": 20.0,
+   "name": "Drowned Host",
+   "width": 0.6
+  },
+  "cataclysm:elite_draugr": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:black_steel_ingot": 0.0325,
+    "cataclysm:black_steel_nugget": 0.495,
+    "minecraft:bone": 1.0175,
+    "minecraft:rotten_flesh": 0.96
+   },
+   "height": 2.6,
+   "hp": 32.0,
+   "name": "Elite Draugr",
+   "width": 0.8
+  },
+  "cataclysm:hippocamtus": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:lacrima": 2.555
+   },
+   "height": 3.0,
+   "hp": 85.0,
+   "name": "Hippocamtus",
+   "width": 0.95
+  },
+  "cataclysm:ignis": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:ignitium_ingot": 3.0,
+    "cataclysm:music_disc_ignis": 0.0725
+   },
+   "height": 3.5,
+   "hp": 450.0,
+   "name": "Ignis",
+   "width": 2.25
+  },
+  "cataclysm:ignited_berserker": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "minecraft:the_nether"
+   ],
+   "drops": {
+    "cataclysm:dying_ember": 0.97
+   },
+   "height": 2.4,
+   "hp": 65.0,
+   "name": "Ignited Berserker",
+   "width": 1.0
+  },
+  "cataclysm:ignited_revenant": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:burning_ashes": 1.0
+   },
+   "height": 2.8,
+   "hp": 80.0,
+   "name": "Ignited Revenant",
+   "width": 1.6
+  },
+  "cataclysm:kobolediator": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:ancient_metal_ingot": 1.995,
+    "cataclysm:kobolediator_skull": 1.0,
+    "cataclysm:koboleton_bone": 4.0275
+   },
+   "height": 4.4,
+   "hp": 180.0,
+   "name": "Kobolediator",
+   "width": 2.4
+  },
+  "cataclysm:koboleton": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "cataclysm:ancient_metal_ingot": 0.02,
+    "cataclysm:ancient_metal_nugget": 0.5375,
+    "cataclysm:koboleton_bone": 0.9775
+   },
+   "height": 1.6,
+   "hp": 25.0,
+   "name": "Koboleton",
+   "width": 0.85
+  },
+  "cataclysm:lionfish": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:lionfish": 1.0,
+    "minecraft:bone_meal": 0.05
+   },
+   "height": 0.55,
+   "hp": 12.0,
+   "name": "Lionfish",
+   "width": 0.6
+  },
+  "cataclysm:maledictus": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:cursium_ingot": 3.57,
+    "cataclysm:music_disc_maledictus": 0.1
+   },
+   "height": 3.0,
+   "hp": 420.0,
+   "name": "Maledictus",
+   "width": 1.5
+  },
+  "cataclysm:netherite_monstrosity": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:infernal_forge": 1.0,
+    "cataclysm:lava_power_cell": 20.0675,
+    "cataclysm:monstrous_horn": 1.0,
+    "cataclysm:music_disc_netherite_monstrosity": 0.095
+   },
+   "height": 5.75,
+   "hp": 600.0,
+   "name": "Netherite Monstrosity",
+   "width": 3.0
+  },
+  "cataclysm:royal_draugr": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:black_steel_ingot": 0.0175,
+    "cataclysm:black_steel_nugget": 0.5125,
+    "minecraft:bone": 0.9575,
+    "minecraft:rotten_flesh": 0.95
+   },
+   "height": 2.05,
+   "hp": 30.0,
+   "name": "Royal Draugr",
+   "width": 0.975
+  },
+  "cataclysm:scylla": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:essence_of_the_storm": 3.505,
+    "cataclysm:lacrima": 12.07,
+    "cataclysm:music_disc_scylla": 0.085
+   },
+   "height": 3.0,
+   "hp": 390.0,
+   "name": "Scylla",
+   "width": 1.4
+  },
+  "cataclysm:symbiocto": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:lacrima": 0.0625,
+    "minecraft:ink_sac": 1.9475
+   },
+   "height": 0.95,
+   "hp": 16.0,
+   "name": "Symbiocto",
+   "width": 1.1
+  },
+  "cataclysm:the_baby_leviathan": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "cataclysm:abyssal_egg": 1.0
+   },
+   "height": 0.42,
+   "hp": 120.0,
+   "name": "The Baby Leviathan",
+   "width": 0.75
+  },
+  "cataclysm:the_harbinger": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:music_disc_the_harbinger": 0.0925,
+    "cataclysm:witherite_block": 1.0
+   },
+   "height": 3.75,
+   "hp": 390.0,
+   "name": "The Harbinger",
+   "width": 1.6
+  },
+  "cataclysm:the_leviathan": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:abyssal_egg": 1.0,
+    "cataclysm:music_disc_the_leviathan": 0.095,
+    "cataclysm:tidal_claws": 1.0
+   },
+   "height": 3.0,
+   "hp": 400.0,
+   "name": "The Leviathan",
+   "width": 4.5
+  },
+  "cataclysm:the_prowler": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:iron_ingot": 5.9225,
+    "minecraft:redstone": 6.9675
+   },
+   "height": 2.75,
+   "hp": 160.0,
+   "name": "The Prowler",
+   "width": 2.5
+  },
+  "cataclysm:the_watcher": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:iron_ingot": 1.9675,
+    "minecraft:redstone": 0.9575
+   },
+   "height": 0.85,
+   "hp": 25.0,
+   "name": "The Watcher",
+   "width": 0.85
+  },
+  "cataclysm:urchinkin": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:lacrima": 0.0375
+   },
+   "height": 0.7,
+   "hp": 12.0,
+   "name": "Urchinkin",
+   "width": 0.7
+  },
+  "cataclysm:wadjet": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "cataclysm:ancient_metal_ingot": 3.0025
+   },
+   "height": 3.4,
+   "hp": 150.0,
+   "name": "Wadjet",
+   "width": 0.85
+  },
+  "crabbersdelight:crab": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "crabbersdelight:crab": 1.0,
+    "crabbersdelight:crab_claw": 0.495
+   },
+   "height": 0.7,
+   "hp": 10.0,
+   "name": "Crab",
+   "width": 0.7
+  },
+  "enchanted:mandrake": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "enchanted:mandrake_root": 1.0,
+    "enchanted:mandrake_seeds": 1.515
+   },
+   "height": 0.7,
+   "hp": 20.0,
+   "name": "Mandrake",
+   "width": 0.4
+  },
+  "forbidden_arcanus:corrupt_lost_soul": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "forbidden_arcanus:corrupt_soul": 1.0
+   },
+   "height": 0.6,
+   "hp": 14.0,
+   "name": "Corrupt Lost Soul",
+   "width": 0.35
+  },
+  "forbidden_arcanus:enchanted_lost_soul": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "forbidden_arcanus:enchanted_soul": 1.0
+   },
+   "height": 0.6,
+   "hp": 14.0,
+   "name": "Enchanted Lost Soul",
+   "width": 0.35
+  },
+  "forbidden_arcanus:lost_soul": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:deep_ocean",
+    "mintmachine:mines",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "forbidden_arcanus:soul": 1.0
+   },
+   "height": 0.6,
+   "hp": 14.0,
+   "name": "Lost Soul",
+   "width": 0.35
+  },
+  "friendsandfoes:barnacle": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "friendsandfoes:barnacle_tooth": 0.91
+   },
+   "height": 0.90000004,
+   "hp": 40.0,
+   "name": "Barnacle",
+   "width": 2.0295
+  },
+  "friendsandfoes:copper_golem": {
+   "boss": false,
+   "category": "misc",
+   "dims": [],
+   "drops": {
+    "minecraft:copper_ingot": 2.0275
+   },
+   "height": 1.375,
+   "hp": 20.0,
+   "name": "Copper Golem",
+   "width": 0.75
+  },
+  "friendsandfoes:crab": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "friendsandfoes:crab_claw": 1.0
+   },
+   "height": 0.5625,
+   "hp": 12.0,
+   "name": "Crab",
+   "width": 0.875
+  },
+  "friendsandfoes:glare": {
+   "boss": false,
+   "category": "friendsandfoes:glares",
+   "dims": [
+    "mintmachine:mines"
+   ],
+   "drops": {
+    "minecraft:glow_berries": 1.11
+   },
+   "height": 1.1875,
+   "hp": 10.0,
+   "name": "Glare",
+   "width": 0.875
+  },
+  "friendsandfoes:iceologer": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "friendsandfoes:totem_of_freezing": 1.0,
+    "minecraft:blue_ice": 0.965,
+    "minecraft:emerald": 0.4975
+   },
+   "height": 1.95,
+   "hp": 24.0,
+   "name": "Iceologer",
+   "width": 0.6
+  },
+  "friendsandfoes:illusioner": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "friendsandfoes:totem_of_illusion": 1.0,
+    "minecraft:arrow": 0.975,
+    "minecraft:emerald": 0.5025
+   },
+   "height": 1.95,
+   "hp": 24.0,
+   "name": "Illusioner",
+   "width": 0.6
+  },
+  "friendsandfoes:moobloom": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:beef": 1.915,
+    "minecraft:leather": 0.9925
+   },
+   "height": 1.4,
+   "hp": 10.0,
+   "name": "Moobloom",
+   "width": 0.9
+  },
+  "friendsandfoes:penguin": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "friendsandfoes:penguin_feather": 1.0525
+   },
+   "height": 1.1875,
+   "hp": 12.0,
+   "name": "Penguin",
+   "width": 0.875
+  },
+  "friendsandfoes:tuff_golem": {
+   "boss": false,
+   "category": "misc",
+   "dims": [],
+   "drops": {
+    "minecraft:tuff": 1.99
+   },
+   "height": 1.0625,
+   "hp": 20.0,
+   "name": "Tuff Golem",
+   "width": 0.75
+  },
+  "friendsandfoes:wildfire": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "friendsandfoes:wildfire_crown_fragment": 4.01
+   },
+   "height": 2.8125,
+   "hp": 120.0,
+   "name": "Wildfire",
+   "width": 1.05
+  },
+  "hearthandharvest:crow": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "hearthandharvest:crow_feather": 0.5025
+   },
+   "height": 0.5,
+   "hp": 6.0,
+   "name": "Crow",
+   "width": 0.4
+  },
+  "meadow:water_buffalo": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "meadow:raw_buffalo_meat": 2.9425,
+    "minecraft:leather": 1.455
+   },
+   "height": 1.4,
+   "hp": 10.0,
+   "name": "Water Buffalo",
+   "width": 0.9
+  },
+  "minecraft:camel": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:leather": 0.9725
+   },
+   "height": 2.375,
+   "hp": 32.0,
+   "name": "Camel",
+   "width": 1.7
+  },
+  "minecraft:camel_husk": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:rotten_flesh": 2.48
+   },
+   "height": 2.375,
+   "hp": 32.0,
+   "name": "Camel Husk",
+   "width": 1.7
+  },
+  "minecraft:cat": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:string": 1.0175
+   },
+   "height": 0.7,
+   "hp": 10.0,
+   "name": "Cat",
+   "width": 0.6
+  },
+  "minecraft:copper_golem": {
+   "boss": false,
+   "category": "misc",
+   "dims": [],
+   "drops": {
+    "minecraft:copper_ingot": 1.96
+   },
+   "height": 0.98,
+   "hp": 12.0,
+   "name": "Copper Golem",
+   "width": 0.49
+  },
+  "minecraft:dolphin": {
+   "boss": false,
+   "category": "water_creature",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "minecraft:cod": 0.505
+   },
+   "height": 0.6,
+   "hp": 10.0,
+   "name": "Dolphin",
+   "width": 0.9
+  },
+  "minecraft:donkey": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:leather": 1.02
+   },
+   "height": 1.5,
+   "hp": 53.0,
+   "name": "Donkey",
+   "width": 1.3964844
+  },
+  "minecraft:horse": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:leather": 0.9875
+   },
+   "height": 1.6,
+   "hp": 53.0,
+   "name": "Horse",
+   "width": 1.3964844
+  },
+  "minecraft:llama": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:leather": 1.01
+   },
+   "height": 1.87,
+   "hp": 53.0,
+   "name": "Llama",
+   "width": 0.9
+  },
+  "minecraft:mule": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:leather": 1.0125
+   },
+   "height": 1.6,
+   "hp": 53.0,
+   "name": "Mule",
+   "width": 1.3964844
+  },
+  "minecraft:nautilus": {
+   "boss": false,
+   "category": "water_creature",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "minecraft:nautilus_shell": 0.0625
+   },
+   "height": 0.95,
+   "hp": 15.0,
+   "name": "Nautilus",
+   "width": 0.875
+  },
+  "minecraft:panda": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:bamboo": 1.0
+   },
+   "height": 1.25,
+   "hp": 20.0,
+   "name": "Panda",
+   "width": 1.3
+  },
+  "minecraft:parched": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:arrow": 0.935,
+    "minecraft:bone": 1.05
+   },
+   "height": 1.99,
+   "hp": 16.0,
+   "name": "Parched",
+   "width": 0.6
+  },
+  "minecraft:parrot": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:feather": 1.46
+   },
+   "height": 0.9,
+   "hp": 6.0,
+   "name": "Parrot",
+   "width": 0.5
+  },
+  "minecraft:pillager": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "farmersdelight:onion": 0.0275
+   },
+   "height": 1.95,
+   "hp": 24.0,
+   "name": "Pillager",
+   "width": 0.6
+  },
+  "minecraft:pufferfish": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "minecraft:bone_meal": 0.0525,
+    "minecraft:pufferfish": 1.0
+   },
+   "height": 0.7,
+   "hp": 3.0,
+   "name": "Pufferfish",
+   "width": 0.7
+  },
+  "minecraft:salmon": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "minecraft:bone_meal": 0.0475,
+    "minecraft:salmon": 1.0
+   },
+   "height": 0.4,
+   "hp": 3.0,
+   "name": "Salmon",
+   "width": 0.7
+  },
+  "minecraft:strider": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:the_nether"
+   ],
+   "drops": {
+    "minecraft:string": 3.515
+   },
+   "height": 1.7,
+   "hp": 20.0,
+   "name": "Strider",
+   "width": 0.9
+  },
+  "minecraft:trader_llama": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:leather": 0.9875
+   },
+   "height": 1.87,
+   "hp": 53.0,
+   "name": "Trader Llama",
+   "width": 0.9
+  },
+  "minecraft:tropical_fish": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [
+    "mintmachine:deep_ocean",
+    "mintmachine:mines"
+   ],
+   "drops": {
+    "minecraft:bone_meal": 0.065,
+    "minecraft:tropical_fish": 1.0
+   },
+   "height": 0.4,
+   "hp": 3.0,
+   "name": "Tropical Fish",
+   "width": 0.5
+  },
+  "minecraft:turtle": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:seagrass": 1.0275
+   },
+   "height": 0.4,
+   "hp": 30.0,
+   "name": "Turtle",
+   "width": 1.2
+  },
+  "minecraft:zombie_nautilus": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:rotten_flesh": 1.4725
+   },
+   "height": 0.95,
+   "hp": 15.0,
+   "name": "Zombie Nautilus",
+   "width": 0.875
+  },
+  "naturalist:alligator": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "naturalist:tooth": 1.965
+   },
+   "height": 0.8,
+   "hp": 30.0,
+   "name": "Alligator",
+   "width": 1.8
+  },
+  "naturalist:anglerfish": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "minecraft:glowstone_dust": 0.2,
+    "naturalist:anglerfish": 1.0
+   },
+   "height": 0.8,
+   "hp": 8.0,
+   "name": "Anglerfish",
+   "width": 0.9
+  },
+  "naturalist:bass": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [],
+   "drops": {
+    "naturalist:bass": 1.0
+   },
+   "height": 0.4,
+   "hp": 3.0,
+   "name": "Bass",
+   "width": 0.3
+  },
+  "naturalist:bear": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "naturalist:fur": 1.505
+   },
+   "height": 1.7,
+   "hp": 30.0,
+   "name": "Bear",
+   "width": 1.4
+  },
+  "naturalist:bird": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands",
+    "northstar:mars"
+   ],
+   "drops": {
+    "minecraft:feather": 1.4875
+   },
+   "height": 0.6,
+   "hp": 6.0,
+   "name": "Bird",
+   "width": 0.5
+  },
+  "naturalist:black_bear": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "naturalist:fur": 1.515
+   },
+   "height": 1.3,
+   "hp": 24.0,
+   "name": "Black Bear",
+   "width": 1.3
+  },
+  "naturalist:blobfish": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "naturalist:blobfish": 1.0
+   },
+   "height": 0.4,
+   "hp": 3.0,
+   "name": "Blobfish",
+   "width": 0.8
+  },
+  "naturalist:butterfly": {
+   "boss": false,
+   "category": "ambient",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:bone_meal": 0.44
+   },
+   "height": 0.6,
+   "hp": 3.0,
+   "name": "Butterfly",
+   "width": 0.7
+  },
+  "naturalist:capybara": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "naturalist:bushmeat": 0.4975,
+    "naturalist:fur": 0.5075
+   },
+   "height": 0.9,
+   "hp": 14.0,
+   "name": "Capybara",
+   "width": 0.9
+  },
+  "naturalist:caterpillar": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:bone_meal": 0.5075
+   },
+   "height": 0.4,
+   "hp": 3.0,
+   "name": "Caterpillar",
+   "width": 0.4
+  },
+  "naturalist:catfish": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [],
+   "drops": {
+    "naturalist:catfish": 1.0
+   },
+   "height": 0.4,
+   "hp": 6.0,
+   "name": "Catfish",
+   "width": 0.7
+  },
+  "naturalist:clam": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "naturalist:clam_meat": 1.0
+   },
+   "height": 0.6,
+   "hp": 30.0,
+   "name": "Clam",
+   "width": 1.0
+  },
+  "naturalist:crab": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "ecologics:crab_meat": 1.475,
+    "minecraft:nautilus_shell": 0.055
+   },
+   "height": 0.6,
+   "hp": 8.0,
+   "name": "Crab",
+   "width": 0.5
+  },
+  "naturalist:desert_scorpion": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "naturalist:scorpion_poison_gland": 0.1175
+   },
+   "height": 0.3,
+   "hp": 12.0,
+   "name": "Desert Scorpion",
+   "width": 0.7
+  },
+  "naturalist:duck": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:feather": 1.0075,
+    "naturalist:duck": 1.0
+   },
+   "height": 1.0,
+   "hp": 4.0,
+   "name": "Duck",
+   "width": 0.6
+  },
+  "naturalist:elephant": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "naturalist:bushmeat": 2.0175,
+    "naturalist:hide": 3.9775
+   },
+   "height": 3.5,
+   "hp": 100.0,
+   "name": "Elephant",
+   "width": 2.5
+  },
+  "naturalist:firefly": {
+   "boss": false,
+   "category": "ambient",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "naturalist:glow_goop": 1.0
+   },
+   "height": 0.6,
+   "hp": 4.0,
+   "name": "Firefly",
+   "width": 0.7
+  },
+  "naturalist:giant_isopod": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "minecraft:bone_meal": 0.525
+   },
+   "height": 0.4,
+   "hp": 12.0,
+   "name": "Giant Isopod",
+   "width": 0.6
+  },
+  "naturalist:giraffe": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:hay_block": 0.535,
+    "naturalist:bushmeat": 1.495
+   },
+   "height": 5.4,
+   "hp": 32.0,
+   "name": "Giraffe",
+   "width": 1.9
+  },
+  "naturalist:great_white_shark": {
+   "boss": false,
+   "category": "water_creature",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "naturalist:tooth": 3.575
+   },
+   "height": 1.6,
+   "hp": 80.0,
+   "name": "Great White Shark",
+   "width": 1.4
+  },
+  "naturalist:hedgehog": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "naturalist:morsel": 1.0
+   },
+   "height": 0.5,
+   "hp": 12.0,
+   "name": "Hedgehog",
+   "width": 0.6
+  },
+  "naturalist:hippo": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:melon_slice": 2.9375
+   },
+   "height": 1.8,
+   "hp": 70.0,
+   "name": "Hippo",
+   "width": 1.8
+  },
+  "naturalist:jellyfish": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "minecraft:slime_ball": 0.2
+   },
+   "height": 1.0,
+   "hp": 3.0,
+   "name": "Jellyfish",
+   "width": 1.0
+  },
+  "naturalist:jungle_scorpion": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "naturalist:scorpion_poison_gland": 0.16
+   },
+   "height": 1.0,
+   "hp": 16.0,
+   "name": "Jungle Scorpion",
+   "width": 1.2
+  },
+  "naturalist:komodo_dragon": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "naturalist:bushmeat": 1.0,
+    "naturalist:hide": 0.47
+   },
+   "height": 0.7,
+   "hp": 30.0,
+   "name": "Komodo Dragon",
+   "width": 1.3
+  },
+  "naturalist:lion": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "naturalist:fur": 1.5,
+    "naturalist:tooth": 1.9475
+   },
+   "height": 1.8,
+   "hp": 30.0,
+   "name": "Lion",
+   "width": 1.5
+  },
+  "naturalist:lizard": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:bone_meal": 0.555,
+    "naturalist:morsel": 0.4775
+   },
+   "height": 0.5,
+   "hp": 8.0,
+   "name": "Lizard",
+   "width": 0.8
+  },
+  "naturalist:lizard_tail": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "naturalist:lizard_tail": 1.0
+   },
+   "height": 0.5,
+   "hp": 6.0,
+   "name": "Lizard Tail",
+   "width": 0.7
+  },
+  "naturalist:mammoth": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "naturalist:fat": 2.4825,
+    "naturalist:fur": 2.5075,
+    "naturalist:mammoth_meat": 2.5275
+   },
+   "height": 4.0,
+   "hp": 120.0,
+   "name": "Mammoth",
+   "width": 2.5
+  },
+  "naturalist:mole": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:dirt": 0.7375,
+    "naturalist:fur": 0.77
+   },
+   "height": 0.65,
+   "hp": 8.0,
+   "name": "Mole",
+   "width": 0.7
+  },
+  "naturalist:ostrich": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:feather": 0.5025,
+    "naturalist:drumstick": 0.82
+   },
+   "height": 2.5,
+   "hp": 30.0,
+   "name": "Ostrich",
+   "width": 1.2
+  },
+  "naturalist:piranha": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [
+    "mintmachine:mines",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:bone_meal": 0.0375,
+    "naturalist:piranha": 1.0
+   },
+   "height": 0.6,
+   "hp": 6.0,
+   "name": "Piranha",
+   "width": 0.5
+  },
+  "naturalist:rat": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "naturalist:fur": 1.11,
+    "naturalist:morsel": 1.0
+   },
+   "height": 0.6,
+   "hp": 6.0,
+   "name": "Rat",
+   "width": 0.9
+  },
+  "naturalist:ray": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "ecologics:crab_meat": 1.4425
+   },
+   "height": 0.4,
+   "hp": 14.0,
+   "name": "Ray",
+   "width": 1.0
+  },
+  "naturalist:rhino": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "naturalist:bushmeat": 1.99,
+    "naturalist:hide": 2.0
+   },
+   "height": 3.0,
+   "hp": 60.0,
+   "name": "Rhino",
+   "width": 2.5
+  },
+  "naturalist:snail": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:mines",
+    "mintmachine:sky_islands",
+    "northstar:mars",
+    "northstar:mercury",
+    "northstar:moon",
+    "northstar:venus"
+   ],
+   "drops": {
+    "minecraft:slime_ball": 0.505,
+    "naturalist:snail_shell": 1.0
+   },
+   "height": 0.7,
+   "hp": 3.0,
+   "name": "Snail",
+   "width": 0.7
+  },
+  "naturalist:snake": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "naturalist:morsel": 0.4825,
+    "naturalist:tooth": 0.6675
+   },
+   "height": 0.7,
+   "hp": 12.0,
+   "name": "Snake",
+   "width": 0.6
+  },
+  "naturalist:tiger": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "naturalist:fur": 0.7975,
+    "naturalist:tooth": 0.6975
+   },
+   "height": 1.8,
+   "hp": 32.0,
+   "name": "Tiger",
+   "width": 1.5
+  },
+  "naturalist:tortoise": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:turtle_scute": 0.53
+   },
+   "height": 0.875,
+   "hp": 30.0,
+   "name": "Tortoise",
+   "width": 1.2
+  },
+  "naturalist:turkey": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:feather": 0.9325,
+    "naturalist:drumstick": 1.0
+   },
+   "height": 0.8,
+   "hp": 6.0,
+   "name": "Turkey",
+   "width": 0.6
+  },
+  "naturalist:vulture": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:feather": 0.95,
+    "minecraft:rotten_flesh": 0.985,
+    "naturalist:morsel": 0.535
+   },
+   "height": 0.5,
+   "hp": 14.0,
+   "name": "Vulture",
+   "width": 0.9
+  },
+  "naturalist:whale": {
+   "boss": false,
+   "category": "water_creature",
+   "dims": [
+    "mintmachine:deep_ocean"
+   ],
+   "drops": {
+    "minecraft:cod": 0.385,
+    "minecraft:salmon": 0.34,
+    "minecraft:tropical_fish": 0.155,
+    "naturalist:fat": 3.66
+   },
+   "height": 2.5,
+   "hp": 80.0,
+   "name": "Whale",
+   "width": 3.0
+  },
+  "naturalist:zebra": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:leather": 0.955,
+    "naturalist:bushmeat": 1.5275
+   },
+   "height": 1.5,
+   "hp": 53.0,
+   "name": "Zebra",
+   "width": 1.3964844
+  },
+  "quark:crab": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "crabbersdelight:crab_legs": 0.5,
+    "quark:crab_shell": 0.2475
+   },
+   "height": 0.5,
+   "hp": 20.0,
+   "name": "Crab",
+   "width": 0.9
+  },
+  "quark:forgotten": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:arrow": 5.945,
+    "minecraft:bone": 2.4525,
+    "quark:forgotten_hat": 1.0
+   },
+   "height": 2.4,
+   "hp": 60.0,
+   "name": "Forgotten",
+   "width": 0.7
+  },
+  "quark:foxhound": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:the_nether"
+   ],
+   "drops": {
+    "minecraft:coal": 1.48,
+    "minecraft:leather": 1.525
+   },
+   "height": 0.8,
+   "hp": 8.0,
+   "name": "Foxhound",
+   "width": 0.8
+  },
+  "quark:stoneling": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "ae2:spatial_storage",
+    "create_abyss:abyss",
+    "create_dimension:steamworks_realm",
+    "createteleporters:pocket_dimension",
+    "minecraft:overworld",
+    "mintmachine:deep_ocean",
+    "mintmachine:mines",
+    "mintmachine:sky_islands",
+    "thaumaturge:outer_lands",
+    "twilightforest:twilight_forest"
+   ],
+   "drops": {
+    "quark:diamond_heart": 1.0
+   },
+   "height": 0.9,
+   "hp": 8.0,
+   "name": "Stoneling",
+   "width": 0.5
+  },
+  "quark:wraith": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "minecraft:the_nether",
+    "mintmachine:deep_ocean",
+    "mintmachine:mines",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "quark:soul_bead": 1.0
+   },
+   "height": 1.95,
+   "hp": 20.0,
+   "name": "Wraith",
+   "width": 0.6
+  },
+  "thaumaturge:arcane_bore": {
+   "boss": false,
+   "category": "misc",
+   "dims": [],
+   "drops": {
+    "create:brass_sheet": 0.495,
+    "thaumaturge:crystal_aer": 0.19,
+    "thaumaturge:crystal_terra": 0.215,
+    "thaumaturge:mechanism_simple": 0.5175,
+    "thaumaturge:mind_clockwork": 0.225,
+    "thaumaturge:morphic_resonator": 0.175,
+    "thaumaturge:plank_greatwood": 0.4825
+   },
+   "height": 0.9,
+   "hp": 50.0,
+   "name": "Arcane Bore",
+   "width": 0.9
+  },
+  "thaumaturge:brainy_drowned": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:carrot": 0.005,
+    "minecraft:iron_ingot": 0.005,
+    "minecraft:potato": 0.005,
+    "minecraft:rotten_flesh": 0.9525,
+    "thaumaturge:brain": 0.535
+   },
+   "height": 1.95,
+   "hp": 25.0,
+   "name": "Angry Drowned",
+   "width": 0.6
+  },
+  "thaumaturge:brainy_husk": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:carrot": 0.015,
+    "minecraft:iron_ingot": 0.005,
+    "minecraft:potato": 0.01,
+    "minecraft:rotten_flesh": 1.06,
+    "thaumaturge:brain": 0.5125,
+    "thaumaturge:occult_armor_trim_smithing_template": 0.015
+   },
+   "height": 1.95,
+   "hp": 25.0,
+   "name": "Angry Husk",
+   "width": 0.6
+  },
+  "thaumaturge:brainy_zombie": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:deep_ocean",
+    "mintmachine:mines",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:carrot": 0.0025,
+    "minecraft:iron_ingot": 0.01,
+    "minecraft:rotten_flesh": 0.99,
+    "thaumaturge:brain": 0.5375
+   },
+   "height": 1.95,
+   "hp": 25.0,
+   "name": "Angry Zombie",
+   "width": 0.6
+  },
+  "thaumaturge:cultist_cleric": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:gold_nugget": 1.0225,
+    "thaumaturge:curio_rites": 0.015
+   },
+   "height": 1.8,
+   "hp": 24.0,
+   "name": "Crimson Cleric",
+   "width": 0.6
+  },
+  "thaumaturge:cultist_knight": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:gold_nugget": 0.985,
+    "thaumaturge:curio_rites": 0.01
+   },
+   "height": 1.8,
+   "hp": 30.0,
+   "name": "Crimson Knight",
+   "width": 0.6
+  },
+  "thaumaturge:cultist_leader": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "thaumaturge:loot_bag_rare": 1.0
+   },
+   "height": 2.25,
+   "hp": 150.0,
+   "name": "Cultist Praetor",
+   "width": 0.75
+  },
+  "thaumaturge:cultist_ranger": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:gold_nugget": 0.9775,
+    "thaumaturge:curio_rites": 0.0175
+   },
+   "height": 1.8,
+   "hp": 30.0,
+   "name": "Crimson Ranger",
+   "width": 0.6
+  },
+  "thaumaturge:cultist_ranger_captain": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:gold_nugget": 1.025,
+    "thaumaturge:curio_rites": 0.11
+   },
+   "height": 1.8,
+   "hp": 60.0,
+   "name": "Crimson Ranger Captain",
+   "width": 0.6
+  },
+  "thaumaturge:eldritch_crab": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:ender_pearl": 0.3325
+   },
+   "height": 0.6,
+   "hp": 20.0,
+   "name": "Eldritch Crab",
+   "width": 0.8
+  },
+  "thaumaturge:eldritch_golem": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "thaumaturge:loot_bag_rare": 1.0,
+    "thaumaturge:primordial_pearl": 1.0
+   },
+   "height": 3.5,
+   "hp": 400.0,
+   "name": "Eldritch Golem",
+   "width": 1.75
+  },
+  "thaumaturge:eldritch_guardian": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "thaumaturge:outer_lands"
+   ],
+   "drops": {
+    "thaumaturge:eldritch_eye": 0.055
+   },
+   "height": 2.25,
+   "hp": 50.0,
+   "name": "Eldritch Guardian",
+   "width": 0.8
+  },
+  "thaumaturge:eldritch_warden": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "thaumaturge:loot_bag_rare": 1.0,
+    "thaumaturge:primordial_pearl": 1.0
+   },
+   "height": 3.5,
+   "hp": 400.0,
+   "name": "Eldritch Warden",
+   "width": 1.5
+  },
+  "thaumaturge:giant_brainy_zombie": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:rotten_flesh": 12.265,
+    "thaumaturge:brain": 0.4925
+   },
+   "height": 1.95,
+   "hp": 60.0,
+   "name": "Furious Zombie",
+   "width": 0.6
+  },
+  "thaumaturge:pech": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:gold_nugget": 0.985,
+    "thaumaturge:curio_knowledge": 0.01
+   },
+   "height": 1.8,
+   "hp": 30.0,
+   "name": "Pech Forager",
+   "width": 0.6
+  },
+  "thaumaturge:turret_crossbow": {
+   "boss": false,
+   "category": "misc",
+   "dims": [],
+   "drops": {
+    "thaumaturge:mechanism_simple": 0.4925,
+    "thaumaturge:mind_clockwork": 0.18,
+    "thaumaturge:plank_greatwood": 1.0125
+   },
+   "height": 1.25,
+   "hp": 30.0,
+   "name": "Automated Crossbow",
+   "width": 0.95
+  },
+  "thaumaturge:turret_crossbow_advanced": {
+   "boss": false,
+   "category": "misc",
+   "dims": [],
+   "drops": {
+    "create:brass_sheet": 0.295,
+    "create:iron_sheet": 0.6925,
+    "thaumaturge:mechanism_simple": 0.5375,
+    "thaumaturge:mind_biothaumic": 0.1875,
+    "thaumaturge:plank_greatwood": 1.0175
+   },
+   "height": 1.5,
+   "hp": 40.0,
+   "name": "Advanced Automated Crossbow",
+   "width": 0.95
+  },
+  "twilightforest:knight_phantom": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "twilightdelight:phantom_bone": 1.5025
+   },
+   "height": 2.5,
+   "hp": 35.0,
+   "name": "Knight Phantom",
+   "width": 1.25
+  },
+  "twilightforest:snow_guardian": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "minecraft:snowball": 0.98
+   },
+   "height": 1.8,
+   "hp": 10.0,
+   "name": "Snow Guardian",
+   "width": 0.6
+  },
+  "twilightforest:tiny_bird": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "twilightforest:twilight_forest"
+   ],
+   "drops": {
+    "minecraft:feather": 0.9525
+   },
+   "height": 0.3,
+   "hp": 4.0,
+   "name": "Tiny Bird",
+   "width": 0.3
+  },
+  "wildernature:beaver": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:stick": 2.0125
+   },
+   "height": 0.5,
+   "hp": 10.0,
+   "name": "Beaver",
+   "width": 0.6
+  },
+  "wildernature:bison": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:leather": 1.4875,
+    "wildernature:bison_horn": 0.0375,
+    "wildernature:bison_meat": 1.95
+   },
+   "height": 2.2,
+   "hp": 32.0,
+   "name": "Bison",
+   "width": 1.8
+  },
+  "wildernature:boar": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:porkchop": 2.0125
+   },
+   "height": 1.1,
+   "hp": 12.0,
+   "name": "Boar",
+   "width": 1.1
+  },
+  "wildernature:cassowary": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:feather": 0.485,
+    "wildernature:cassowary_meat": 1.4725
+   },
+   "height": 0.8,
+   "hp": 16.0,
+   "name": "Cassowary",
+   "width": 0.8
+  },
+  "wildernature:deer": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:leather": 1.4675,
+    "wildernature:venison": 2.015
+   },
+   "height": 1.6,
+   "hp": 10.0,
+   "name": "Deer",
+   "width": 1.3
+  },
+  "wildernature:dog": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:bone": 1.9975
+   },
+   "height": 1.3,
+   "hp": 12.0,
+   "name": "Dog",
+   "width": 0.9
+  },
+  "wildernature:elephant": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "wildernature:thick_leather": 3.005
+   },
+   "height": 3.5,
+   "hp": 60.0,
+   "name": "Elephant",
+   "width": 2.5
+  },
+  "wildernature:giraffe": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "wildernature:thick_leather": 0.5075
+   },
+   "height": 3.5,
+   "hp": 24.0,
+   "name": "Giraffe",
+   "width": 1.5
+  },
+  "wildernature:hippo": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "wildernature:thick_leather": 2.5425
+   },
+   "height": 2.4,
+   "hp": 36.0,
+   "name": "Hippo",
+   "width": 2.0
+  },
+  "wildernature:minisheep": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:mutton": 1.0
+   },
+   "height": 1.3,
+   "hp": 10.0,
+   "name": "Minisheep",
+   "width": 0.9
+  },
+  "wildernature:raccoon": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "wildernature:loot_bag": 0.525
+   },
+   "height": 0.6,
+   "hp": 6.0,
+   "name": "Raccoon",
+   "width": 0.6
+  },
+  "wildernature:squirrel": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "minecraft:overworld",
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "wildernature:hazelnut": 0.9775
+   },
+   "height": 0.9,
+   "hp": 10.0,
+   "name": "Squirrel",
+   "width": 0.4
+  },
+  "wildernature:swift_fox": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:bone": 2.0125
+   },
+   "height": 0.9,
+   "hp": 14.0,
+   "name": "Swift Fox",
+   "width": 0.7
+  },
+  "wildernature:turkey": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "mintmachine:sky_islands"
+   ],
+   "drops": {
+    "minecraft:feather": 1.5275,
+    "wildernature:turkey_meat": 2.0325
+   },
+   "height": 1.0,
+   "hp": 6.0,
+   "name": "Turkey",
+   "width": 0.6
+  }
+ }
+}

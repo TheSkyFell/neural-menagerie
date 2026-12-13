@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alpinewhispers"
+    }
+  ],
+  "entity": "alpinewhispers:alpine_sheep",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.alpinewhispers.alpine_sheep",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:mutton",
+      "count": 32
+    },
+    {
+      "id": "alpinewhispers:homespun_wool",
+      "count": 32
+    }
+  ]
+}

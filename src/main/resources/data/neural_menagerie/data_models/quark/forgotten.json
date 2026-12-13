@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "quark"
+    }
+  ],
+  "entity": "quark:forgotten",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {
+    "scale": 0.83
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.quark.forgotten",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:arrow",
+      "count": 64
+    },
+    {
+      "id": "minecraft:bone",
+      "count": 48
+    }
+  ]
+}

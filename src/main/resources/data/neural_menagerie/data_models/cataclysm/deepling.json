@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:deepling",
+  "variants": [
+    "cataclysm:deepling_brute",
+    "cataclysm:deepling_angler"
+  ],
+  "name_color": "#7FB238",
+  "display": {
+    "scale": 0.87
+  },
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.cataclysm.deepling",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:nautilus_shell",
+      "count": 8
+    }
+  ]
+}

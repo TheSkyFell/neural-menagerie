@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bosses_of_mass_destruction"
+    }
+  ],
+  "entity": "bosses_of_mass_destruction:void_blossom",
+  "variants": [],
+  "name_color": "#FFAA00",
+  "display": {
+    "scale": 0.2
+  },
+  "sim_cost": 4096,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.bosses_of_mass_destruction.void_blossom",
+  "fabricator_drops": [
+    {
+      "id": "bosses_of_mass_destruction:crystal_fruit",
+      "count": 2
+    },
+    {
+      "id": "bosses_of_mass_destruction:void_thorn",
+      "count": 2
+    }
+  ]
+}

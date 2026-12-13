@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wildernature"
+    }
+  ],
+  "entity": "wildernature:cassowary",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.wildernature.cassowary",
+  "fabricator_drops": [
+    {
+      "id": "wildernature:cassowary_meat",
+      "count": 32
+    },
+    {
+      "id": "minecraft:feather",
+      "count": 24
+    }
+  ]
+}

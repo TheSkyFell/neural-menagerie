@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/TheSkyFell/neural-menagerie/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/TheSkyFell/neural-menagerie"
+authors="${mod_authors}"
+credits="Made for the Create: Mint & Machine modpack"
+description='''
+Hostile Neural Networks data models for mobs from other mods: Naturalist, L_Ender's Cataclysm, Thaumaturge, Wilder Nature, Friends & Foes, Quark, Bosses of Mass Destruction, Botania, Forbidden & Arcanus and more, plus the vanilla mobs Hostile Neural Networks leaves out. Each model loads only when its mob's mod is installed. Bosses give their materials, never trophies, weapons or music discs.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Written against Hostile Neural Networks 6.6 (1.21.1).
+[[dependencies.${mod_id}]]
+    modId="hostilenetworks"
+    type="required"
+    versionRange="[6.6,)"
+    ordering="AFTER"
+    side="BOTH"

@@ -1,0 +1,55 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "entity": "thaumaturge:arcane_bore",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.thaumaturge.arcane_bore",
+  "fabricator_drops": [
+    {
+      "id": "thaumaturge:mechanism_simple",
+      "count": 24
+    },
+    {
+      "id": "create:brass_sheet",
+      "count": 24,
+      "optional": true
+    },
+    {
+      "id": "thaumaturge:plank_greatwood",
+      "count": 24
+    },
+    {
+      "id": "thaumaturge:mind_clockwork",
+      "count": 16
+    },
+    {
+      "id": "thaumaturge:crystal_terra",
+      "count": 16
+    },
+    {
+      "id": "thaumaturge:crystal_aer",
+      "count": 16
+    },
+    {
+      "id": "thaumaturge:morphic_resonator",
+      "count": 16
+    }
+  ]
+}

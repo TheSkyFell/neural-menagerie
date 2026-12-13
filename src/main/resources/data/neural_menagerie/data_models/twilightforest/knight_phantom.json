@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "entity": "twilightforest:knight_phantom",
+  "variants": [],
+  "name_color": "#FFAA00",
+  "display": {
+    "scale": 0.8
+  },
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:twilight_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.twilightforest.knight_phantom",
+  "fabricator_drops": [
+    {
+      "id": "twilightdelight:phantom_bone",
+      "count": 2,
+      "optional": true
+    }
+  ]
+}

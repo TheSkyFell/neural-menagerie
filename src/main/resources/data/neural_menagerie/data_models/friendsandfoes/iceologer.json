@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "friendsandfoes"
+    }
+  ],
+  "entity": "friendsandfoes:iceologer",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.friendsandfoes.iceologer",
+  "fabricator_drops": [
+    {
+      "id": "friendsandfoes:totem_of_freezing",
+      "count": 1
+    },
+    {
+      "id": "minecraft:blue_ice",
+      "count": 32
+    },
+    {
+      "id": "minecraft:emerald",
+      "count": 8
+    }
+  ]
+}

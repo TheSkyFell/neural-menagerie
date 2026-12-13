@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "entity": "thaumaturge:eldritch_guardian",
+  "variants": [],
+  "name_color": "#B068D6",
+  "display": {
+    "scale": 0.89
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.thaumaturge.eldritch_guardian",
+  "fabricator_drops": [
+    {
+      "id": "thaumaturge:eldritch_eye",
+      "count": 8
+    }
+  ]
+}

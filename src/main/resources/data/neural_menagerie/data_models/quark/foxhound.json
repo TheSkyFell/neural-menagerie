@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "quark"
+    }
+  ],
+  "entity": "quark:foxhound",
+  "variants": [],
+  "name_color": "#D0473A",
+  "display": {},
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.quark.foxhound",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:leather",
+      "count": 32
+    },
+    {
+      "id": "minecraft:coal",
+      "count": 32
+    }
+  ]
+}

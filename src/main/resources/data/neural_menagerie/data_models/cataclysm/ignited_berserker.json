@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:ignited_berserker",
+  "variants": [],
+  "name_color": "#D0473A",
+  "display": {
+    "scale": 0.83
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.cataclysm.ignited_berserker",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:dying_ember",
+      "count": 8
+    }
+  ]
+}

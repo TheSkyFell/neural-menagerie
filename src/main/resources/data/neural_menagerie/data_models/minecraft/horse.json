@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    }
+  ],
+  "entity": "minecraft:horse",
+  "variants": [
+    "minecraft:donkey",
+    "minecraft:mule"
+  ],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.minecraft.horse",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:leather",
+      "count": 32
+    }
+  ]
+}

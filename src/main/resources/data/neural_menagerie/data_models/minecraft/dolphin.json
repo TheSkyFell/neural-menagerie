@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    }
+  ],
+  "entity": "minecraft:dolphin",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.minecraft.dolphin",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:cod",
+      "count": 24
+    }
+  ]
+}

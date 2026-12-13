@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "quark"
+    }
+  ],
+  "entity": "quark:wraith",
+  "variants": [],
+  "name_color": "#D0473A",
+  "display": {},
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.quark.wraith",
+  "fabricator_drops": [
+    {
+      "id": "quark:soul_bead",
+      "count": 32
+    }
+  ]
+}

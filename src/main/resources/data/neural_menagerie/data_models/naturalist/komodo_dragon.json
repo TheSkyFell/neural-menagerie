@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "naturalist"
+    }
+  ],
+  "entity": "naturalist:komodo_dragon",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.naturalist.komodo_dragon",
+  "fabricator_drops": [
+    {
+      "id": "naturalist:bushmeat",
+      "count": 32
+    },
+    {
+      "id": "naturalist:hide",
+      "count": 24
+    }
+  ]
+}

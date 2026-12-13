@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "naturalist"
+    }
+  ],
+  "entity": "naturalist:desert_scorpion",
+  "variants": [
+    "naturalist:jungle_scorpion"
+  ],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.naturalist.desert_scorpion",
+  "fabricator_drops": [
+    {
+      "id": "naturalist:scorpion_poison_gland",
+      "count": 16
+    }
+  ]
+}

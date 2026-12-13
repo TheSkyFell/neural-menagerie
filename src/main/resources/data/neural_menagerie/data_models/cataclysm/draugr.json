@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:draugr",
+  "variants": [
+    "cataclysm:royal_draugr",
+    "cataclysm:elite_draugr"
+  ],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.cataclysm.draugr",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:bone",
+      "count": 32
+    },
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 32
+    },
+    {
+      "id": "cataclysm:black_steel_nugget",
+      "count": 24
+    },
+    {
+      "id": "cataclysm:black_steel_ingot",
+      "count": 8
+    }
+  ]
+}

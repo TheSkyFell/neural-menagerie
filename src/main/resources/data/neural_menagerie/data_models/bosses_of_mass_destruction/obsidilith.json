@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bosses_of_mass_destruction"
+    }
+  ],
+  "entity": "bosses_of_mass_destruction:obsidilith",
+  "variants": [],
+  "name_color": "#FFAA00",
+  "display": {
+    "scale": 0.45
+  },
+  "sim_cost": 4096,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.bosses_of_mass_destruction.obsidilith",
+  "fabricator_drops": [
+    {
+      "id": "bosses_of_mass_destruction:obsidian_heart",
+      "count": 2
+    }
+  ]
+}

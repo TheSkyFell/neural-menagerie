@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewery"
+    }
+  ],
+  "entity": "brewery:beer_elemental",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.brewery.beer_elemental",
+  "fabricator_drops": [
+    {
+      "id": "brewery:half_chicken",
+      "count": 32
+    },
+    {
+      "id": "brewery:fried_chicken",
+      "count": 32
+    },
+    {
+      "id": "brewery:patterned_wool",
+      "count": 32
+    }
+  ]
+}

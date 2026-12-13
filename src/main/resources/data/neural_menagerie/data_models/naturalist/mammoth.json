@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "naturalist"
+    }
+  ],
+  "entity": "naturalist:mammoth",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {
+    "scale": 0.5
+  },
+  "sim_cost": 768,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.naturalist.mammoth",
+  "fabricator_drops": [
+    {
+      "id": "naturalist:mammoth_meat",
+      "count": 48
+    },
+    {
+      "id": "naturalist:fur",
+      "count": 48
+    },
+    {
+      "id": "naturalist:fat",
+      "count": 48
+    }
+  ]
+}

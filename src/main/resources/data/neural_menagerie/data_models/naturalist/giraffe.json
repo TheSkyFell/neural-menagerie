@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "naturalist"
+    }
+  ],
+  "entity": "naturalist:giraffe",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {
+    "scale": 0.37
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.naturalist.giraffe",
+  "fabricator_drops": [
+    {
+      "id": "naturalist:bushmeat",
+      "count": 32
+    },
+    {
+      "id": "minecraft:hay_block",
+      "count": 24
+    }
+  ]
+}

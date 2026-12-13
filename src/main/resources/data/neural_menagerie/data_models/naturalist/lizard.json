@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "naturalist"
+    }
+  ],
+  "entity": "naturalist:lizard",
+  "variants": [
+    "naturalist:lizard_tail"
+  ],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.naturalist.lizard",
+  "fabricator_drops": [
+    {
+      "id": "naturalist:lizard_tail",
+      "count": 32
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "count": 24
+    },
+    {
+      "id": "naturalist:morsel",
+      "count": 24
+    }
+  ]
+}

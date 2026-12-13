@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:koboleton",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.cataclysm.koboleton",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:koboleton_bone",
+      "count": 4
+    },
+    {
+      "id": "cataclysm:ancient_metal_nugget",
+      "count": 8
+    },
+    {
+      "id": "cataclysm:ancient_metal_ingot",
+      "count": 3
+    }
+  ]
+}

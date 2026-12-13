@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    }
+  ],
+  "entity": "forbidden_arcanus:enchanted_lost_soul",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.forbidden_arcanus.enchanted_lost_soul",
+  "fabricator_drops": [
+    {
+      "id": "forbidden_arcanus:enchanted_soul",
+      "count": 32
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:cindaria",
+  "variants": [
+    "cataclysm:hippocamtus",
+    "cataclysm:clawdian",
+    "cataclysm:urchinkin"
+  ],
+  "name_color": "#7FB238",
+  "display": {
+    "scale": 0.87
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.cataclysm.cindaria",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:lacrima",
+      "count": 2
+    }
+  ]
+}

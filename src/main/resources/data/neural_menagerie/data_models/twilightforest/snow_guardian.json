@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "entity": "twilightforest:snow_guardian",
+  "variants": [],
+  "name_color": "#2ECC9A",
+  "display": {},
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:twilight_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.twilightforest.snow_guardian",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:snowball",
+      "count": 16
+    }
+  ]
+}

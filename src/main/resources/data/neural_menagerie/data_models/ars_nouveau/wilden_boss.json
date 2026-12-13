@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ],
+  "entity": "ars_nouveau:wilden_boss",
+  "variants": [],
+  "name_color": "#FFAA00",
+  "display": {
+    "scale": 0.8
+  },
+  "sim_cost": 8192,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.ars_nouveau.wilden_boss",
+  "fabricator_drops": [
+    {
+      "id": "ars_nouveau:wilden_tribute",
+      "count": 2
+    }
+  ]
+}

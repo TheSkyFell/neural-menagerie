@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wildernature"
+    }
+  ],
+  "entity": "wildernature:hippo",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {
+    "scale": 0.83
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.wildernature.hippo",
+  "fabricator_drops": [
+    {
+      "id": "wildernature:thick_leather",
+      "count": 48
+    }
+  ]
+}

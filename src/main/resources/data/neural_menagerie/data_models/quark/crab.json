@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "quark"
+    }
+  ],
+  "entity": "quark:crab",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.quark.crab",
+  "fabricator_drops": [
+    {
+      "id": "crabbersdelight:crab_legs",
+      "count": 24,
+      "optional": true
+    },
+    {
+      "id": "quark:crab_shell",
+      "count": 16
+    }
+  ]
+}

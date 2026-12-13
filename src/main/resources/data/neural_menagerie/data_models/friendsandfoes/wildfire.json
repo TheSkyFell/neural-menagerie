@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "friendsandfoes"
+    }
+  ],
+  "entity": "friendsandfoes:wildfire",
+  "variants": [],
+  "name_color": "#D0473A",
+  "display": {
+    "scale": 0.71
+  },
+  "sim_cost": 768,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.friendsandfoes.wildfire",
+  "fabricator_drops": [
+    {
+      "id": "friendsandfoes:wildfire_crown_fragment",
+      "count": 12
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "entity": "thaumaturge:cultist_knight",
+  "variants": [
+    "thaumaturge:cultist_cleric",
+    "thaumaturge:cultist_ranger",
+    "thaumaturge:cultist_ranger_captain"
+  ],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.thaumaturge.cultist_knight",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:gold_nugget",
+      "count": 32
+    },
+    {
+      "id": "thaumaturge:curio_rites",
+      "count": 8
+    }
+  ]
+}

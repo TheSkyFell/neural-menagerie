@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:netherite_monstrosity",
+  "variants": [],
+  "name_color": "#FFAA00",
+  "display": {
+    "scale": 0.35
+  },
+  "sim_cost": 8192,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.cataclysm.netherite_monstrosity",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:lava_power_cell",
+      "count": 1
+    },
+    {
+      "id": "cataclysm:monstrous_horn",
+      "count": 1
+    }
+  ]
+}

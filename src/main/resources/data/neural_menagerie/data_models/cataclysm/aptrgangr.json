@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:aptrgangr",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {
+    "scale": 0.5
+  },
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.cataclysm.aptrgangr",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:black_steel_nugget",
+      "count": 12
+    },
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 12
+    },
+    {
+      "id": "minecraft:bone",
+      "count": 12
+    },
+    {
+      "id": "cataclysm:black_steel_ingot",
+      "count": 8
+    },
+    {
+      "id": "cataclysm:strange_key",
+      "count": 1
+    }
+  ]
+}

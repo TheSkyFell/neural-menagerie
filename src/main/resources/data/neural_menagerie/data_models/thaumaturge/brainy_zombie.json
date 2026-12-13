@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "entity": "thaumaturge:brainy_zombie",
+  "variants": [
+    "thaumaturge:brainy_drowned",
+    "thaumaturge:brainy_husk"
+  ],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.thaumaturge.brainy_zombie",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 32
+    },
+    {
+      "id": "thaumaturge:brain",
+      "count": 24
+    },
+    {
+      "id": "minecraft:carrot",
+      "count": 6
+    },
+    {
+      "id": "thaumaturge:occult_armor_trim_smithing_template",
+      "count": 2
+    },
+    {
+      "id": "minecraft:iron_ingot",
+      "count": 6
+    },
+    {
+      "id": "minecraft:potato",
+      "count": 6
+    }
+  ]
+}

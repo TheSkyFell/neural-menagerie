@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wildernature"
+    }
+  ],
+  "entity": "wildernature:bison",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.wildernature.bison",
+  "fabricator_drops": [
+    {
+      "id": "wildernature:bison_meat",
+      "count": 32
+    },
+    {
+      "id": "minecraft:leather",
+      "count": 32
+    },
+    {
+      "id": "wildernature:bison_horn",
+      "count": 1
+    }
+  ]
+}

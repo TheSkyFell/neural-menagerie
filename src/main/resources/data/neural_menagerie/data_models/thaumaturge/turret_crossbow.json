@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "entity": "thaumaturge:turret_crossbow",
+  "variants": [
+    "thaumaturge:turret_crossbow_advanced"
+  ],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.thaumaturge.turret_crossbow",
+  "fabricator_drops": [
+    {
+      "id": "thaumaturge:plank_greatwood",
+      "count": 32
+    },
+    {
+      "id": "create:iron_sheet",
+      "count": 24,
+      "optional": true
+    },
+    {
+      "id": "thaumaturge:mechanism_simple",
+      "count": 24
+    },
+    {
+      "id": "create:brass_sheet",
+      "count": 16,
+      "optional": true
+    },
+    {
+      "id": "thaumaturge:mind_biothaumic",
+      "count": 4
+    },
+    {
+      "id": "thaumaturge:mind_clockwork",
+      "count": 16
+    }
+  ]
+}

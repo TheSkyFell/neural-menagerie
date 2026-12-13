@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "naturalist"
+    }
+  ],
+  "entity": "naturalist:rhino",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {
+    "scale": 0.67
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.naturalist.rhino",
+  "fabricator_drops": [
+    {
+      "id": "naturalist:hide",
+      "count": 32
+    },
+    {
+      "id": "naturalist:bushmeat",
+      "count": 32
+    }
+  ]
+}

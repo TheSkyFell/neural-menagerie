@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:the_prowler",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {
+    "scale": 0.73
+  },
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.cataclysm.the_prowler",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:redstone",
+      "count": 16
+    },
+    {
+      "id": "minecraft:iron_ingot",
+      "count": 16
+    }
+  ]
+}
