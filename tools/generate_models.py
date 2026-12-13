@@ -133,6 +133,8 @@ def sim_cost(hp, boss):
 # Weapons and equipment that the class check can't tell apart from materials.
 EXCLUDE = {'cataclysm:infernal_forge', 'cataclysm:sandstorm_in_a_bottle', 'cataclysm:tidal_claws', 'cataclysm:gauntlet_of_guard',
            'cataclysm:remnant_skull'}
+# Newer vanilla mobs that 1.21.1 only has through Vanilla Backport: their models load only with it.
+BACKPORT = {'minecraft:camel_husk', 'minecraft:copper_golem', 'minecraft:parched', 'minecraft:zombie_nautilus'}
 COMMON_INGOTS = {'minecraft:iron_ingot', 'minecraft:gold_ingot', 'minecraft:copper_ingot'}
 
 COLORS = {'overworld': '#7FB238', 'nether': '#D0473A', 'end': '#B068D6', 'twilight': '#2ECC9A'}
@@ -169,6 +171,8 @@ def model(members):
     conditions = [{'type': 'neoforge:mod_loaded', 'modid': 'hostilenetworks'}]
     if ns != 'minecraft':
         conditions.append({'type': 'neoforge:mod_loaded', 'modid': ns})
+    if eid in BACKPORT:
+        conditions.append({'type': 'neoforge:mod_loaded', 'modid': 'vanillabackport'})
     if pred == 'twilight' and ns != 'twilightforest':
         conditions.append({'type': 'neoforge:mod_loaded', 'modid': 'twilightforest'})
     path = f"{ns}/{eid.split(':')[1]}"

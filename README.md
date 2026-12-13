@@ -6,7 +6,8 @@ from other mods, so they can be simulated like the vanilla ones.
 137 models, from Naturalist, L_Ender's Cataclysm, Thaumaturge, Wilder Nature, Friends & Foes, Quark, Bosses of Mass
 Destruction, Botania, Ars Nouveau, Forbidden & Arcanus, Enchanted, the Let's Do mods, Crabber's Delight and The Twilight
 Forest, plus the vanilla mobs Hostile Neural Networks leaves out (horses, llamas, fish, striders, turtles and more).
-Each model loads only when its mob's mod is installed.
+Each model loads only when its mob's mod is installed (Vanilla Backport for the copper golem, camel husk, parched and
+zombie nautilus).
 
 ## How the numbers were chosen
 

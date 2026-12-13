@@ -3,6 +3,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vanillabackport"
     }
   ],
   "entity": "minecraft:zombie_nautilus",
