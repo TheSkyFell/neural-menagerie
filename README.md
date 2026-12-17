@@ -3,9 +3,9 @@
 [Hostile Neural Networks](https://www.curseforge.com/minecraft/mc-mods/hostile-neural-networks) data models for mobs
 from other mods, so they can be simulated like the vanilla ones.
 
-137 models, from Naturalist, L_Ender's Cataclysm, Thaumaturge, Wilder Nature, Friends & Foes, Quark, Bosses of Mass
-Destruction, Botania, Ars Nouveau, Forbidden & Arcanus, Enchanted, the Let's Do mods, Crabber's Delight and The Twilight
-Forest, plus the vanilla mobs Hostile Neural Networks leaves out (horses, llamas, fish, striders, turtles and more).
+163 models, from Naturalist, L_Ender's Cataclysm, Thaumaturge, Wilder Nature, Friends & Foes, Quark, Bosses of Mass
+Destruction, Botania, Ars Nouveau, Forbidden & Arcanus, Enchanted, the Let's Do mods, Crabber's Delight, The Twilight
+Forest, The Aether, Deep Aether, The Undergarden and Create Riftborne, plus the vanilla mobs Hostile Neural Networks leaves out (horses, llamas, fish, striders, turtles and more).
 Each model loads only when its mob's mod is installed (Vanilla Backport for the copper golem, camel husk, parched and
 zombie nautilus).
 
@@ -23,7 +23,9 @@ The numbers are set to sit next to Hostile Neural Networks' own models:
   Create: Mint & Machine Shipping Bin) stays at or under the model's FE/t, which is where HNN's own shulker model sits.
   Counts above that come down, to no fewer than one.
 - **Bosses** give their materials (cores, essences, ingots, eggs), never trophies, heads, weapons, armour or music
-  discs. Ordinary mobs don't give weapons, tools, armour, spawn eggs or music discs either.
+  discs. Ordinary mobs don't give weapons, tools, armour, spawn eggs or music discs either. Dungeon keys are left out
+  too, since they would open a dungeon's treasure without its boss; so the Slider, the Valkyrie Queen and the Eye of
+  the Storm, whose other drops are only stone or a weapon, have no model.
 - The **generalized prediction** follows where the mob lives: Nether, End or space, Twilight Forest, else Overworld.
 - Mobs that share their drops share a model (for example all three deeplings, or horses, donkeys and mules).
 

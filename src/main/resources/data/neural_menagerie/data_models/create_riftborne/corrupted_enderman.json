@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_riftborne"
+    }
+  ],
+  "entity": "create_riftborne:corrupted_enderman",
+  "variants": [],
+  "name_color": "#B068D6",
+  "display": {
+    "scale": 0.69
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.create_riftborne.corrupted_enderman",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:ender_pearl",
+      "count": 16
+    }
+  ]
+}

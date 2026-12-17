@@ -35,12 +35,17 @@ GROUPS = [
     ['naturalist:bear', 'naturalist:black_bear'],
     ['naturalist:desert_scorpion', 'naturalist:jungle_scorpion'],
     ['naturalist:lizard', 'naturalist:lizard_tail'],
+    ['undergarden:rotwalker', 'undergarden:rotling', 'undergarden:rotbelcher', 'undergarden:rotbeast'],
+    ['undergarden:mog', 'undergarden:smog_mog'],
 ]
 # Items a mob drops that its model leaves out: a hatchling shouldn't make its parent boss's egg for a
 # fraction of the boss's simulation cost.
 LEAVE_OFF = {'cataclysm:the_baby_leviathan': {'cataclysm:abyssal_egg'}}
 # Mobs whose only drops aren't worth simulating.
-SKIP = {'minecraft:pillager', 'naturalist:butterfly', 'naturalist:caterpillar', 'naturalist:giant_isopod', 'minecraft:nautilus'}
+SKIP = {'minecraft:pillager', 'naturalist:butterfly', 'naturalist:caterpillar', 'naturalist:giant_isopod', 'minecraft:nautilus',
+        # Beta 4: only stone or decoration, a breakable pot, a mask, and bosses whose only loot is a dungeon key and stone
+        'undergarden:stoneborn', 'undergarden:sploogie', 'undergarden:mysterious_pot', 'undergarden:denizen', 'aether:sentry',
+        'aether:slider', 'deep_aether:eots_controller'}
 # Bosses whose drops come from code rather than their loot table: what one kill gives.
 MANUAL_DROPS = {
     'botania:doppleganger': {'botania:life_essence': 6.0, 'botania:black_lotus': 2.0},
@@ -54,7 +59,7 @@ NETHER = {'quark:wraith', 'cataclysm:ignis', 'cataclysm:ignited_revenant', 'cata
 END = {'bosses_of_mass_destruction:obsidilith'}
 OVERWORLD_DIMS = {'minecraft:overworld', 'mintmachine:sky_islands', 'mintmachine:mines', 'mintmachine:deep_ocean',
                   'create_dimension:steamworks_realm', 'create_abyss:abyss'}
-SPACE_PREFIXES = ('northstar:', 'thaumaturge:outer_lands', 'minecraft:the_end')
+SPACE_PREFIXES = ('northstar:', 'thaumaturge:outer_lands', 'minecraft:the_end', 'create_riftborne:')
 
 BAD_CLASS = re.compile(r'(Sword|Axe|Bow|Crossbow|Trident|Mace|Armor|Armour|Shield|Digger|Pickaxe|Shovel|Hoe|Tiered|Weapon|'
                        r'Trophy|SpawnEgg|Record|Scepter|Wand|Staff|Spear|Hammer|Glaive|Elytra|Hat|Claw)', re.I)
@@ -132,7 +137,10 @@ def sim_cost(hp, boss):
 
 # Weapons and equipment that the class check can't tell apart from materials.
 EXCLUDE = {'cataclysm:infernal_forge', 'cataclysm:sandstorm_in_a_bottle', 'cataclysm:tidal_claws', 'cataclysm:gauntlet_of_guard',
-           'cataclysm:remnant_skull'}
+           'cataclysm:remnant_skull',
+           # Dungeon keys open a dungeon's treasure chest: making them would skip its boss. The Iron Ring is an accessory.
+           'aether:bronze_dungeon_key', 'aether:silver_dungeon_key', 'aether:gold_dungeon_key', 'deep_aether:brass_dungeon_key',
+           'aether:iron_ring'}
 # Newer vanilla mobs that 1.21.1 only has through Vanilla Backport: their models load only with it.
 BACKPORT = {'minecraft:camel_husk', 'minecraft:copper_golem', 'minecraft:parched', 'minecraft:zombie_nautilus'}
 COMMON_INGOTS = {'minecraft:iron_ingot', 'minecraft:gold_ingot', 'minecraft:copper_ingot'}

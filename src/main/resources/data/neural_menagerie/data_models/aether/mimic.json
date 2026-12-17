@@ -1,0 +1,58 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aether"
+    }
+  ],
+  "entity": "aether:mimic",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.aether.mimic",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:chest",
+      "count": 32
+    },
+    {
+      "id": "aether:enchanted_dart",
+      "count": 2
+    },
+    {
+      "id": "aether:poison_dart",
+      "count": 24
+    },
+    {
+      "id": "aether:golden_dart",
+      "count": 24
+    },
+    {
+      "id": "aether:zanite_gemstone",
+      "count": 16
+    },
+    {
+      "id": "aether:golden_amber",
+      "count": 16
+    },
+    {
+      "id": "aether:icestone",
+      "count": 16
+    },
+    {
+      "id": "aether:ambrosium_shard",
+      "count": 16
+    }
+  ]
+}

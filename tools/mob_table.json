@@ -1,6 +1,160 @@
 {
- "_about": "Facts from a test server running the Create: Mint & Machine modpack (2026-12-13): each mob's health, size, boss tag, spawn dimensions, and average drops per player kill over 400 loot-table rolls. Item facts: class, stack size, rarity.",
+ "_about": "Facts from a test server running the Create: Mint & Machine modpack (2026-12-13): each mob's health, size, boss tag, spawn dimensions, and average drops per player kill over 400 loot-table rolls. Item facts: class, stack size, rarity. The Aether, Deep Aether, Undergarden and Riftborne mobs were measured the same way on 2026-12-17 (beta 4).",
  "items": {
+  "aether:aechor_petal": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:ambrosium_shard": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:ambrosium_torch": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:blue_aercloud": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:bronze_dungeon_key": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "AETHER_LOOT",
+   "stack": 1
+  },
+  "aether:carved_stone": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:cold_aercloud": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:enchanted_dart": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 64
+  },
+  "aether:gold_dungeon_key": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "AETHER_LOOT",
+   "stack": 1
+  },
+  "aether:golden_amber": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:golden_dart": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:holystone_pickaxe": {
+   "block": false,
+   "class": "Weapon",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 1
+  },
+  "aether:icestone": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:iron_ring": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 1
+  },
+  "aether:poison_dart": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:sentry_stone": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:silver_dungeon_key": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "AETHER_LOOT",
+   "stack": 1
+  },
+  "aether:skyroot_pickaxe": {
+   "block": false,
+   "class": "Weapon",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 1
+  },
+  "aether:sun_altar": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:swet_ball": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "aether:victory_medal": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "AETHER_LOOT",
+   "stack": 10
+  },
+  "aether:zanite_gemstone": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
   "alpinewhispers:homespun_wool": {
    "block": true,
    "class": "BlockItem",
@@ -379,6 +533,27 @@
    "rarity": "COMMON",
    "stack": 64
   },
+  "deep_aether:brass_dungeon_key": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "AETHER_LOOT",
+   "stack": 1
+  },
+  "deep_aether:raw_aerglow_fish": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "deep_aether:raw_quail": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
   "ecologics:crab_meat": {
    "block": false,
    "class": "Item",
@@ -484,6 +659,13 @@
    "rarity": "COMMON",
    "stack": 64
   },
+  "minecraft:air": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 1
+  },
   "minecraft:arrow": {
    "block": false,
    "class": "ArrowItem",
@@ -530,6 +712,13 @@
    "block": true,
    "class": "ItemNameBlockItem",
    "food": true,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:chest": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
    "rarity": "COMMON",
    "stack": 64
   },
@@ -596,6 +785,13 @@
    "rarity": "COMMON",
    "stack": 64
   },
+  "minecraft:glowstone": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
   "minecraft:glowstone_dust": {
    "block": false,
    "class": "Item",
@@ -609,6 +805,13 @@
    "food": false,
    "rarity": "COMMON",
    "stack": 64
+  },
+  "minecraft:golden_sword": {
+   "block": false,
+   "class": "Weapon",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 1
   },
   "minecraft:gunpowder": {
    "block": false,
@@ -760,6 +963,13 @@
   "minecraft:turtle_scute": {
    "block": false,
    "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "minecraft:white_wool": {
+   "block": true,
+   "class": "BlockItem",
    "food": false,
    "rarity": "COMMON",
    "stack": 64
@@ -1030,6 +1240,118 @@
    "rarity": "COMMON",
    "stack": 64
   },
+  "undergarden:blue_mogmoss": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "undergarden:brute_tusk": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "undergarden:cloggrum_nugget": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "undergarden:denizen_mask": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 1
+  },
+  "undergarden:depthrock_pebble": {
+   "block": true,
+   "class": "BlockItem",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "undergarden:forgotten_nugget": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "UNDERGARDEN_FORGOTTEN",
+   "stack": 64
+  },
+  "undergarden:froststeel_nugget": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "undergarden:goo_ball": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "undergarden:mogmoss": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "undergarden:music_disc_mammoth": {
+   "block": false,
+   "class": "Record",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 1
+  },
+  "undergarden:music_disc_relict": {
+   "block": false,
+   "class": "Record",
+   "food": false,
+   "rarity": "RARE",
+   "stack": 1
+  },
+  "undergarden:raw_dweller_meat": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "undergarden:raw_gloomper_leg": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "undergarden:raw_gwibling": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "COMMON",
+   "stack": 64
+  },
+  "undergarden:regalium_crystal": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "UNCOMMON",
+   "stack": 64
+  },
+  "undergarden:utheric_shard": {
+   "block": false,
+   "class": "Item",
+   "food": false,
+   "rarity": "UNDERGARDEN_UTHERIUM",
+   "stack": 64
+  },
   "wildernature:bison_horn": {
    "block": false,
    "class": "BisonHornItem",
@@ -1088,6 +1410,283 @@
   }
  },
  "mobs": {
+  "aether:aechor_plant": {
+   "boss": false,
+   "category": "aether:aether_surface_monster",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "aether:aechor_petal": 1
+   },
+   "height": 1,
+   "hp": 15,
+   "name": "Aechor Plant",
+   "width": 1
+  },
+  "aether:aerbunny": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "minecraft:string": 1.035
+   },
+   "height": 0.5,
+   "hp": 6,
+   "name": "Aerbunny",
+   "width": 0.6
+  },
+  "aether:aerwhale": {
+   "boss": false,
+   "category": "aether:aether_aerwhale",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {},
+   "height": 3,
+   "hp": 20,
+   "name": "Aerwhale",
+   "width": 3
+  },
+  "aether:blue_swet": {
+   "boss": false,
+   "category": "aether:aether_surface_monster",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "aether:blue_aercloud": 1,
+    "aether:swet_ball": 1
+   },
+   "height": 0.9,
+   "hp": 12,
+   "name": "Blue Swet",
+   "width": 0.9
+  },
+  "aether:cockatrice": {
+   "boss": false,
+   "category": "aether:aether_darkness_monster",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "minecraft:feather": 2.4625
+   },
+   "height": 2.15,
+   "hp": 20,
+   "name": "Cockatrice",
+   "width": 0.9
+  },
+  "aether:evil_whirlwind": {
+   "boss": false,
+   "category": "aether:aether_surface_monster",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {},
+   "height": 0.8,
+   "hp": 10,
+   "name": "Evil Whirlwind",
+   "width": 0.6
+  },
+  "aether:fire_minion": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {},
+   "height": 1.95,
+   "hp": 40,
+   "name": "Fire Minion",
+   "width": 1.1
+  },
+  "aether:flying_cow": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "minecraft:beef": 1.9725,
+    "minecraft:leather": 0.9275
+   },
+   "height": 1.4,
+   "hp": 10,
+   "name": "Flying Cow",
+   "width": 0.9
+  },
+  "aether:golden_swet": {
+   "boss": false,
+   "category": "aether:aether_surface_monster",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "minecraft:glowstone": 1
+   },
+   "height": 0.9,
+   "hp": 12,
+   "name": "Golden Swet",
+   "width": 0.9
+  },
+  "aether:mimic": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "aether:ambrosium_shard": 0.1825,
+    "aether:ambrosium_torch": 0.145,
+    "aether:enchanted_dart": 0.78,
+    "aether:golden_amber": 0.195,
+    "aether:golden_dart": 0.66,
+    "aether:holystone_pickaxe": 0.15,
+    "aether:icestone": 0.1925,
+    "aether:iron_ring": 0.18,
+    "aether:poison_dart": 0.77,
+    "aether:skyroot_pickaxe": 0.18,
+    "aether:zanite_gemstone": 0.2175,
+    "minecraft:chest": 1
+   },
+   "height": 2,
+   "hp": 40,
+   "name": "Mimic",
+   "width": 1
+  },
+  "aether:moa": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "minecraft:feather": 2.4675
+   },
+   "height": 2.15,
+   "hp": 35,
+   "name": "Moa",
+   "width": 0.9
+  },
+  "aether:phyg": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "minecraft:feather": 0.5425,
+    "minecraft:porkchop": 2.0475
+   },
+   "height": 0.9,
+   "hp": 10,
+   "name": "Phyg",
+   "width": 0.9
+  },
+  "aether:sentry": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "aether:carved_stone": 0.86,
+    "aether:sentry_stone": 0.14
+   },
+   "height": 0.9,
+   "hp": 10,
+   "name": "Sentry",
+   "width": 0.9
+  },
+  "aether:sheepuff": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "minecraft:mutton": 1.5125,
+    "minecraft:white_wool": 1
+   },
+   "height": 1.3,
+   "hp": 8,
+   "name": "Sheepuff",
+   "width": 0.9
+  },
+  "aether:slider": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "aether:bronze_dungeon_key": 1,
+    "aether:carved_stone": 8.0475
+   },
+   "height": 2,
+   "hp": 400,
+   "name": "Slider",
+   "width": 2
+  },
+  "aether:sun_spirit": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "aether:gold_dungeon_key": 1,
+    "aether:sun_altar": 1
+   },
+   "height": 3.4,
+   "hp": 500,
+   "name": "Sun Spirit",
+   "width": 2.5
+  },
+  "aether:valkyrie": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "aether:victory_medal": 1
+   },
+   "height": 1.95,
+   "hp": 50,
+   "name": "Valkyrie",
+   "width": 0.8
+  },
+  "aether:valkyrie_queen": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "aether:silver_dungeon_key": 1,
+    "minecraft:golden_sword": 1
+   },
+   "height": 1.95,
+   "hp": 500,
+   "name": "Valkyrie Queen",
+   "width": 0.8
+  },
+  "aether:whirlwind": {
+   "boss": false,
+   "category": "aether:aether_surface_monster",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {},
+   "height": 0.8,
+   "hp": 10,
+   "name": "Whirlwind",
+   "width": 0.6
+  },
+  "aether:zephyr": {
+   "boss": false,
+   "category": "aether:aether_sky_monster",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "aether:cold_aercloud": 1.0675
+   },
+   "height": 3.5,
+   "hp": 5,
+   "name": "Zephyr",
+   "width": 4.5
+  },
   "alpinewhispers:alpine_sheep": {
    "boss": false,
    "category": "creature",
@@ -1665,6 +2264,125 @@
    "hp": 10.0,
    "name": "Crab",
    "width": 0.7
+  },
+  "create_riftborne:corrupted_enderman": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "create_riftborne:rift"
+   ],
+   "drops": {
+    "minecraft:ender_pearl": 0.51
+   },
+   "height": 2.9,
+   "hp": 40,
+   "name": "Corrupted Enderman",
+   "width": 0.6
+  },
+  "create_riftborne:skitter": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {},
+   "height": 1.5,
+   "hp": 20,
+   "name": "Skitter",
+   "width": 1.1
+  },
+  "deep_aether:aerglow_fish": {
+   "boss": false,
+   "category": "water_creature",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "deep_aether:raw_aerglow_fish": 1,
+    "minecraft:bone_meal": 0.035
+   },
+   "height": 0.5,
+   "hp": 3,
+   "name": "Aerglow Fish",
+   "width": 0.5
+  },
+  "deep_aether:baby_zephyr": {
+   "boss": false,
+   "category": "aether:aether_sky_monster",
+   "dims": [],
+   "drops": {},
+   "height": 1,
+   "hp": 5,
+   "name": "Baby Zephyr",
+   "width": 1.5
+  },
+  "deep_aether:eots_controller": {
+   "boss": true,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "aether:cold_aercloud": 8.0025,
+    "deep_aether:brass_dungeon_key": 1
+   },
+   "height": 3,
+   "hp": 220.1,
+   "name": "Eye of the Storm",
+   "width": 3
+  },
+  "deep_aether:eots_segment": {
+   "boss": true,
+   "category": "creature",
+   "dims": [],
+   "drops": {},
+   "height": 1,
+   "hp": 10.011,
+   "name": "Eye of the Storm",
+   "width": 1
+  },
+  "deep_aether:gentle_wind": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {},
+   "height": 0.3,
+   "hp": 1,
+   "name": "Gentle Wind",
+   "width": 1
+  },
+  "deep_aether:quail": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {
+    "deep_aether:raw_quail": 1,
+    "minecraft:feather": 0.99
+   },
+   "height": 0.7,
+   "hp": 6,
+   "name": "Quail",
+   "width": 0.35
+  },
+  "deep_aether:venomite": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "aether:the_aether"
+   ],
+   "drops": {},
+   "height": 0.6,
+   "hp": 10,
+   "name": "Venomite",
+   "width": 0.7
+  },
+  "deep_aether:windfly": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {},
+   "height": 0.3,
+   "hp": 6,
+   "name": "Windfly",
+   "width": 1
   },
   "enchanted:mandrake": {
    "boss": false,
@@ -3146,6 +3864,301 @@
    "hp": 4.0,
    "name": "Tiny Bird",
    "width": 0.3
+  },
+  "undergarden:brute": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:brute_tusk": 0.995
+   },
+   "height": 2,
+   "hp": 20,
+   "name": "Brute",
+   "width": 1
+  },
+  "undergarden:denizen": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:denizen_mask": 0.055
+   },
+   "height": 2,
+   "hp": 20,
+   "name": "Denizen",
+   "width": 0.7
+  },
+  "undergarden:dweller": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "minecraft:leather": 0.995,
+    "undergarden:raw_dweller_meat": 2.015
+   },
+   "height": 1.8,
+   "hp": 15,
+   "name": "Dweller",
+   "width": 1.2
+  },
+  "undergarden:forgotten": {
+   "boss": false,
+   "category": "monster",
+   "dims": [],
+   "drops": {},
+   "height": 2.2,
+   "hp": 20,
+   "name": "Forgotten",
+   "width": 0.7
+  },
+  "undergarden:forgotten_guardian": {
+   "boss": true,
+   "category": "monster",
+   "dims": [],
+   "drops": {
+    "undergarden:forgotten_nugget": 10.0725
+   },
+   "height": 3.8,
+   "hp": 80,
+   "name": "Forgotten Guardian",
+   "width": 1
+  },
+  "undergarden:gloomper": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "minecraft:leather": 1.01,
+    "undergarden:raw_gloomper_leg": 1.485
+   },
+   "height": 0.99,
+   "hp": 20,
+   "name": "Gloomper",
+   "width": 0.99
+  },
+  "undergarden:greater_dweller": {
+   "boss": false,
+   "category": "undergarden:stupid",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "minecraft:leather": 2.005,
+    "undergarden:raw_dweller_meat": 5.995
+   },
+   "height": 3,
+   "hp": 100,
+   "name": "Greater Dweller",
+   "width": 2
+  },
+  "undergarden:gwib": {
+   "boss": false,
+   "category": "water_creature",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {},
+   "height": 0.5,
+   "hp": 20,
+   "name": "Gwib",
+   "width": 1
+  },
+  "undergarden:gwibling": {
+   "boss": false,
+   "category": "water_ambient",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "minecraft:bone_meal": 0.05,
+    "undergarden:raw_gwibling": 1
+   },
+   "height": 0.3,
+   "hp": 3,
+   "name": "Gwibling",
+   "width": 0.5
+  },
+  "undergarden:mog": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:depthrock_pebble": 4.4475,
+    "undergarden:mogmoss": 0.46
+   },
+   "height": 1,
+   "hp": 20,
+   "name": "Mog",
+   "width": 1
+  },
+  "undergarden:muncher": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:cloggrum_nugget": 3.0325,
+    "undergarden:froststeel_nugget": 0.9475
+   },
+   "height": 0.8,
+   "hp": 15,
+   "name": "Muncher",
+   "width": 0.8
+  },
+  "undergarden:mysterious_pot": {
+   "boss": false,
+   "category": "creature",
+   "dims": [],
+   "drops": {
+    "minecraft:diamond": 0.045,
+    "undergarden:cloggrum_nugget": 2.8825,
+    "undergarden:froststeel_nugget": 3.195,
+    "undergarden:music_disc_mammoth": 0.045,
+    "undergarden:music_disc_relict": 0.03,
+    "undergarden:regalium_crystal": 0.635,
+    "undergarden:utheric_shard": 0.5725
+   },
+   "height": 1,
+   "hp": 8,
+   "name": "Mysterious Pot",
+   "width": 0.8
+  },
+  "undergarden:nargoyle": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {},
+   "height": 1.5,
+   "hp": 15,
+   "name": "Nargoyle",
+   "width": 1
+  },
+  "undergarden:rotbeast": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:utheric_shard": 4.9875
+   },
+   "height": 3,
+   "hp": 80,
+   "name": "Rotbeast",
+   "width": 1.5
+  },
+  "undergarden:rotbelcher": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:utheric_shard": 3.45
+   },
+   "height": 2.5,
+   "hp": 35,
+   "name": "Rotbelcher",
+   "width": 0.8
+  },
+  "undergarden:rotling": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:utheric_shard": 1
+   },
+   "height": 1,
+   "hp": 10,
+   "name": "Rotling",
+   "width": 0.6
+  },
+  "undergarden:rotwalker": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:utheric_shard": 2.4575
+   },
+   "height": 2.5,
+   "hp": 40,
+   "name": "Rotwalker",
+   "width": 0.8
+  },
+  "undergarden:scintling": {
+   "boss": false,
+   "category": "ambient",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:goo_ball": 1.5325
+   },
+   "height": 0.5,
+   "hp": 2,
+   "name": "Scintling",
+   "width": 1
+  },
+  "undergarden:smog_mog": {
+   "boss": false,
+   "category": "creature",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:blue_mogmoss": 0.485,
+    "undergarden:depthrock_pebble": 4.38
+   },
+   "height": 1.8,
+   "hp": 30,
+   "name": "S'Mog",
+   "width": 0.75
+  },
+  "undergarden:sploogie": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:depthrock_pebble": 4.4975
+   },
+   "height": 0.8,
+   "hp": 20,
+   "name": "Sploogie",
+   "width": 0.8
+  },
+  "undergarden:stoneborn": {
+   "boss": false,
+   "category": "monster",
+   "dims": [
+    "undergarden:undergarden"
+   ],
+   "drops": {
+    "undergarden:depthrock_pebble": 4.46
+   },
+   "height": 2.6,
+   "hp": 50,
+   "name": "Stoneborn",
+   "width": 1
   },
   "wildernature:beaver": {
    "boss": false,

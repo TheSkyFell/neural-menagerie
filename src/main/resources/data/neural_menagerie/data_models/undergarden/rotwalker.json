@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ],
+  "entity": "undergarden:rotwalker",
+  "variants": [
+    "undergarden:rotling",
+    "undergarden:rotbelcher",
+    "undergarden:rotbeast"
+  ],
+  "name_color": "#7FB238",
+  "display": {
+    "scale": 0.8
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.undergarden.rotwalker",
+  "fabricator_drops": [
+    {
+      "id": "undergarden:utheric_shard",
+      "count": 48
+    }
+  ]
+}

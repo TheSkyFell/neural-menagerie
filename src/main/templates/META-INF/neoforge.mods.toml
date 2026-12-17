@@ -11,7 +11,7 @@ displayURL="https://github.com/TheSkyFell/neural-menagerie"
 authors="${mod_authors}"
 credits="Made for the Create: Mint & Machine modpack"
 description='''
-Hostile Neural Networks data models for mobs from other mods: Naturalist, L_Ender's Cataclysm, Thaumaturge, Wilder Nature, Friends & Foes, Quark, Bosses of Mass Destruction, Botania, Forbidden & Arcanus and more, plus the vanilla mobs Hostile Neural Networks leaves out. Each model loads only when its mob's mod is installed. Bosses give their materials, never trophies, weapons or music discs.
+Hostile Neural Networks data models for mobs from other mods: Naturalist, L_Ender's Cataclysm, Thaumaturge, Wilder Nature, Friends & Foes, Quark, Bosses of Mass Destruction, Botania, Forbidden & Arcanus, The Aether, The Undergarden and more, plus the vanilla mobs Hostile Neural Networks leaves out. Each model loads only when its mob's mod is installed. Bosses give their materials, never trophies, weapons or music discs.
 '''
 
 [[dependencies.${mod_id}]]

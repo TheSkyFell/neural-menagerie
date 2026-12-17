@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ],
+  "entity": "undergarden:gloomper",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.undergarden.gloomper",
+  "fabricator_drops": [
+    {
+      "id": "undergarden:raw_gloomper_leg",
+      "count": 32
+    },
+    {
+      "id": "minecraft:leather",
+      "count": 32
+    }
+  ]
+}

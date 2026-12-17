@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hostilenetworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aether"
+    }
+  ],
+  "entity": "aether:phyg",
+  "variants": [],
+  "name_color": "#7FB238",
+  "display": {},
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "neural_menagerie.trivia.aether.phyg",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:porkchop",
+      "count": 32
+    },
+    {
+      "id": "minecraft:feather",
+      "count": 24
+    }
+  ]
+}
